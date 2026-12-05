@@ -26,27 +26,98 @@
 				<li><a href="project2.html">Project 2</a>
    			    <li><a href="project3.html">Project 3</a>
 				<li><a href="project4.html">Project 4</a>
-				<li><a href="future.html">Future Projects</a>
+				<li><a href="future.html">Final Project</a>
 			</ul>
 		</nav>
 	</header>
 	<section>
-		<strong>Kace's Portfolio for DSC 402</strong>
+		<strong>Final Project: Greenhouse Dashboard</strong>
 	</section>
-	<section id="pageContent">
-		<main role="main">
-			<article>
-				<h2>Future Projects will be added as the class goes on</h2>
-				<p>Stay tuned :)</p>
-			</article>
-	
-		</main>
-		<aside>
-			<div><p style="text-align: center;">✰✰✰</p></div>
-			<div><p style="text-align: center;">✰✰✰</p></div>
-			<div><p style="text-align: center;">✰✰✰</p></div>
-		</aside>
+
+	<section>
+		<article>
+			<h2>Overview</h2>
+			<p>
+				For this project, I partnered with Dr. Holly Little from Saginaw Valley State University. She is
+				in charge of an aquaponics greenhouse, with two systems set up within it (AQ1 and AQ2). For each
+				system, there are two large tanks of water (a main tank and a sump tank), each tank containing fish
+				(main tanks have koi fish, and sump tanks have goldfish). Pumps take water out of the tanks at intervals
+				throughout the day and the water is piped up into beds and floats that are growing various types of produce (plants
+				such as lettuce, cucumbers, beans, tomatoes, etc). Beds have clay beads as substrate, where floats have plastic
+				trays floating in a tub that plugs with plants are set down into. In AQ1, there are three beds and two floats. In
+				AQ2, there are three beds and one float.
+			</p>
+			<p>
+				For the project, Dr. Holly was looking for a way to digitize and visualize data about the water qualities in each of the
+				systems and data about the plants that are in each of the beds and floats. The current system was for student workers to write
+				all the water quality and harvest data into a lab notebook, which was kept at the greenhouse. This meant there was no way to
+				pick up on trends within the water quality or for someone who was not at the greenhosue to see what was currently growing in
+				the beds and floats. Another piece of this project was to create an easy way for those working in the greenhouse to record the
+				water quality test results every day.
+			</p>
+		</article>
+
 	</section>
+<section>
+	<article>
+		<h2>Final Dashboard</h2>
+	</article>
+	<div class='tableauPlaceholder' id='viz1796498756546' style='position: relative'>
+	<noscript>
+		<a href='#'>
+			<img alt=' ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;SV&#47;SVSUAquaponicsGreenhouseDashboard&#47;WaterQualityOverview&#47;1_rss.png' style='border: none' />
+		</a>
+	</noscript>
+	<object class='tableauViz'  style='display:none;'>
+		<param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' />
+		<param name='embed_code_version' value='3' />
+		<param name='site_root' value='' />
+		<param name='name' value='SVSUAquaponicsGreenhouseDashboard&#47;WaterQualityOverview' />
+		<param name='tabs' value='yes' />
+		<param name='toolbar' value='yes' />
+		<param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;SV&#47;SVSUAquaponicsGreenhouseDashboard&#47;WaterQualityOverview&#47;1.png' />
+		<param name='animate_transition' value='yes' />
+		<param name='display_static_image' value='yes' />
+		<param name='display_spinner' value='yes' />
+		<param name='display_overlay' value='yes' />
+		<param name='display_count' value='yes' />
+		<param name='language' value='en-US' />
+		<param name='filter' value='publish=yes' />
+	</object>
+</div>
+	<script type='text/javascript'>
+		var divElement = document.getElementById('viz1796498756546');
+		var vizElement = divElement.getElementsByTagName('object')[0];
+		if ( divElement.offsetWidth > 800 )
+		{ vizElement.style.minWidth='800px';vizElement.style.maxWidth='100%';vizElement.style.minHeight='1550px';vizElement.style.maxHeight=(divElement.offsetWidth*0.75)+'px';}
+		else if ( divElement.offsetWidth > 500 )
+		{ vizElement.style.minWidth='800px';vizElement.style.maxWidth='100%';vizElement.style.minHeight='1550px';vizElement.style.maxHeight=(divElement.offsetWidth*0.75)+'px';}
+		else { vizElement.style.width='100%';vizElement.style.minHeight='3150px';vizElement.style.maxHeight=(divElement.offsetWidth*1.77)+'px';}                     var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+
+	<article>
+		<p>
+			In the visualization above, data is pulled from a Google Sheets, and is set up to update daily, which means that the
+			data that is seen in this visualization is live data from the greenhouse. I created four Google Forms for the student
+			workers to fill out for each of the four tests of water quality, and those forms connect to Google Sheets. From the Sheets,
+			a separate tab pulls in only data from the past 60 days, which is then pulled in by Tableau to make the dashboard.
+		</p>
+	</article>
+</section>
+
+	<section>
+	<article>
+		<h2>Process of Creating the Visualization</h2>
+		<p>
+			During the creation process, I initially planned on having graphs for each of the plants showing the amounts harvested from
+			them over time. However, a majority of the plants that are currently planted are varieties of lettuce, which will be
+			harvested all at once, so the graph would not be useful. Another idea that I had planned on doing but decided against was showing
+			both the plant data and the water quality data of one system side-by-side, but that ended up looking very cluttered once all the
+			graphs were added, so I decided against that one as well.
+		</p>
+	</article>
+</section>
+
+
 	<footer>
 		<p> Template credit | <a href="https://html5-templates.com/" target="_blank" rel="nofollow">HTML5 Templates</a></p>
 		<address>
